@@ -1,17 +1,5 @@
 #include <iostream>
 
-// --- Buenas Prácticas ---
-// Identificación: Se incluye la biblioteca estándar iostream.
-// Nombres Significativos: Las funciones tienen nombres claros.
-// Comentarios: Se explican las secciones y la lógica.
-
-/**
- * @brief Implementa la sucesión Factorial de forma recursiva.
- * * La factorial de un número n se define como n * (n-1) * (n-2) * ... * 1.
- * Condición base: factorial(0) = 1.
- * * @param n El número del que se calculará el factorial.
- * @return long long El resultado del factorial. Se usa long long para números grandes.
- */
 long long calcularFactorialRecursivo(int n) {
     // 1. Estructura de Control (Condición de parada de la recursividad)
     if (n < 0) {
@@ -27,13 +15,6 @@ long long calcularFactorialRecursivo(int n) {
     return (long long)n * calcularFactorialRecursivo(n - 1);
 }
 
-/**
- * @brief Implementa la sucesión de Fibonacci usando un enfoque iterativo (bucle 'for').
- * * La sucesión de Fibonacci es F(n) = F(n-1) + F(n-2), con F(0)=0 y F(1)=1.
- * Se elige un enfoque iterativo (estructura de control 'for') por ser más eficiente
- * que la recursividad simple para esta sucesión.
- * * @param n La posición hasta donde se calculará la sucesión (hasta F(n)).
- */
 void imprimirSucesionFibonacci(int n) {
     if (n <= 0) {
         std::cout << "La posición debe ser un número entero positivo mayor a 0." << std::endl;
@@ -65,11 +46,7 @@ void imprimirSucesionFibonacci(int n) {
     std::cout << std::endl;
 }
 
-/**
- * @brief Muestra el menú y gestiona la interacción con el usuario.
- * * Utiliza una estructura de control 'do-while' para el bucle principal
- * y una estructura de control 'switch' para manejar las opciones.
- */
+
 void mostrarMenu() {
     int opcion;
     int numero;
